@@ -8,7 +8,7 @@ builder.Services.AddControllers();
 
 builder.Services.AddApplication();
 builder.Services.AddInfrastructure();
-
+ 
 var app = builder.Build();
 
 // Configure middleware
